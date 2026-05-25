@@ -1,0 +1,13 @@
+[
+  {
+    "weighted_factor_id": "WF-001",
+    "factor_name": "Default Regulatory Weight",
+    "factor_weight": 1.0,
+    "description": "Default weighting applied to deterministic RPN scoring",
+    "active_flag": true,
+    "approval_status": "Approved",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "effective_to": null
+  }
+]

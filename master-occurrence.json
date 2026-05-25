@@ -1,0 +1,14 @@
+[
+  {
+    "occurrence_rule_id": "OCC-001",
+    "band_name": "Rare",
+    "failure_rate_min": 0,
+    "failure_rate_max": 5,
+    "o_score": 1,
+    "active_flag": true,
+    "approval_status": "Approved",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "effective_to": null
+  }
+]

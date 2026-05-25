@@ -1,0 +1,10 @@
+[
+  {
+    "archetype_id": "ARCH-001",
+    "archetype_name": "Delay",
+    "description": "Failure caused by delayed action or missed SLA",
+    "active_flag": true,
+    "approval_status": "Approved",
+    "version": 1
+  }
+]

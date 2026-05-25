@@ -1,0 +1,34 @@
+[
+  {
+    "detectability_rule_id": "DET-001",
+    "band_name": "Real-time automated",
+    "mttd_min_hours": 0,
+    "mttd_max_hours": 0.5,
+    "alert_latency_minutes": 5,
+    "monitoring_coverage_pct": 95,
+    "automation_visibility": "Automated",
+    "d_score": 1,
+    "customer_detected_flag": false,
+    "active_flag": true,
+    "approval_status": "Approved",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "effective_to": null
+  },
+  {
+    "detectability_rule_id": "DET-007",
+    "band_name": "Customer-detected gap",
+    "mttd_min_hours": 60,
+    "mttd_max_hours": null,
+    "alert_latency_minutes": 999,
+    "monitoring_coverage_pct": 20,
+    "automation_visibility": "Manual",
+    "d_score": 9,
+    "customer_detected_flag": true,
+    "active_flag": true,
+    "approval_status": "Approved",
+    "version": 1,
+    "effective_from": "2026-01-01",
+    "effective_to": null
+  }
+]

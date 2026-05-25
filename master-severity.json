@@ -1,0 +1,14 @@
+[
+  {
+    "severity_rule_id": "SEV-001",
+    "condition_name": "SLA_BREACH_FLAG",
+    "s_base": 9,
+    "regulatory_reference": "ICOBS 8.1.1R",
+    "active_flag": true,
+    "approval_status": "Approved",
+    "version": 2,
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "updated_by": "aashifa"
+  }
+]

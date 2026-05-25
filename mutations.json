@@ -1,0 +1,58 @@
+[
+  {
+    "id": "audit-1779711146803",
+    "case_id": "CLAIM-CLM-0000000",
+    "version": 2,
+    "changed_by": "aashifa",
+    "changed_at": "2026-05-25T12:12:26.803Z",
+    "change_type": "rollback",
+    "changes": {
+      "version": {
+        "before": 1,
+        "after": 1
+      }
+    }
+  },
+  {
+    "id": "audit-1779711160029",
+    "case_id": "CLAIM-CLM-0000000",
+    "version": 3,
+    "changed_by": "aashifa",
+    "changed_at": "2026-05-25T12:12:40.029Z",
+    "change_type": "rollback",
+    "changes": {
+      "version": {
+        "before": 2,
+        "after": 1
+      }
+    }
+  },
+  {
+    "id": "audit-1779711946758",
+    "case_id": "CLAIM-CLM-0000000",
+    "version": 4,
+    "changed_by": "aashifa",
+    "changed_at": "2026-05-25T12:25:46.758Z",
+    "change_type": "rollback",
+    "changes": {
+      "version": {
+        "before": 3,
+        "after": 1
+      }
+    }
+  },
+  {
+    "id": "audit-1779711988670",
+    "case_id": "CLAIM-CLM-0000000",
+    "version": 5,
+    "changed_by": "aashifa",
+    "changed_at": "2026-05-25T12:26:28.670Z",
+    "change_type": "rollback",
+    "changes": {
+      "version": {
+        "before": 4,
+        "after": 1
+      }
+    }
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "audit_id": "AUD-1779705182320",
+    "timestamp": "2026-05-25T10:33:02.320Z",
+    "table_name": "sla-register",
+    "rule_id": "SLA-REG-001",
+    "action": "UPDATE_DRAFT",
+    "changed_by": "aashifa",
+    "new_value": {
+      "sla_register_id": "SLA-REG-001",
+      "obligation_id": "OBL-001a",
+      "sla_type": "Regulatory",
+      "sla_threshold_hours": 690,
+      "effective_from": "2026-01-01",
+      "client_editable": false,
+      "active_flag": true,
+      "approval_status": "Draft",
+      "version": 3,
+      "updated_by": "aashifa"
+    }
+  },
+  {
+    "audit_id": "AUD-1779705203550",
+    "timestamp": "2026-05-25T10:33:23.550Z",
+    "table_name": "sla-register",
+    "rule_id": "SLA-REG-001",
+    "action": "APPROVE",
+    "changed_by": "system",
+    "new_value": {
+      "sla_register_id": "SLA-REG-001",
+      "obligation_id": "OBL-001a",
+      "sla_type": "Regulatory",
+      "sla_threshold_hours": 690,
+      "effective_from": "2026-01-01",
+      "client_editable": false,
+      "active_flag": true,
+      "approval_status": "Approved",
+      "version": 3,
+      "updated_by": "aashifa"
+    }
+  },
+  {
+    "audit_id": "AUD-1779705287027",
+    "timestamp": "2026-05-25T10:34:47.027Z",
+    "table_name": "sla-register",
+    "rule_id": "SLA-REG-001",
+    "action": "APPROVE",
+    "changed_by": "aashifa",
+    "new_value": {
+      "sla_register_id": "SLA-REG-001",
+      "obligation_id": "OBL-001a",
+      "sla_type": "Regulatory",
+      "sla_threshold_hours": 690,
+      "effective_from": "2026-01-01",
+      "client_editable": false,
+      "active_flag": true,
+      "approval_status": "Approved",
+      "version": 3,
+      "updated_by": "aashifa"
+    }
+  },
+  {
+    "audit_id": "AUD-1779705963203",
+    "timestamp": "2026-05-25T10:46:03.203Z",
+    "table_name": "severity",
+    "rule_id": "SEV-001",
+    "action": "UPDATE_DRAFT",
+    "changed_by": "aashifa",
+    "new_value": {
+      "severity_id": "SEV-001",
+      "severity_level": 1,
+      "severity_label": "Very Low",
+      "description": "Low operational or compliance impact",
+      "active_flag": true,
+      "approval_status": "Draft",
+      "version": 2,
+      "updated_by": "aashifa"
+    }
+  },
+  {
+    "audit_id": "AUD-1779706085873",
+    "timestamp": "2026-05-25T10:48:05.873Z",
+    "table_name": "severity",
+    "rule_id": "SEV-001",
+    "action": "APPROVE",
+    "changed_by": "aashifa",
+    "new_value": {
+      "severity_id": "SEV-001",
+      "severity_level": 1,
+      "severity_label": "Very Low",
+      "description": "Low operational or compliance impact",
+      "active_flag": true,
+      "approval_status": "Approved",
+      "version": 2,
+      "updated_by": "aashifa"
+    }
+  },
+  {
+    "audit_id": "AUD-1779712351219",
+    "timestamp": "2026-05-25T12:32:31.219Z",
+    "table_name": "severity",
+    "rule_id": "SEV-001",
+    "action": "UPDATE_DRAFT",
+    "changed_by": "aashifa",
+    "new_value": {
+      "severity_rule_id": "SEV-001",
+      "condition_name": "SLA_BREACH_FLAG",
+      "s_base": 9,
+      "regulatory_reference": "ICOBS 8.1.1R",
+      "active_flag": true,
+      "approval_status": "Draft",
+      "version": 2,
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "updated_by": "aashifa"
+    }
+  },
+  {
+    "audit_id": "AUD-1779712420486",
+    "timestamp": "2026-05-25T12:33:40.486Z",
+    "table_name": "severity",
+    "rule_id": "SEV-001",
+    "action": "APPROVE",
+    "changed_by": "aashifa",
+    "new_value": {
+      "severity_rule_id": "SEV-001",
+      "condition_name": "SLA_BREACH_FLAG",
+      "s_base": 9,
+      "regulatory_reference": "ICOBS 8.1.1R",
+      "active_flag": true,
+      "approval_status": "Approved",
+      "version": 2,
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "updated_by": "aashifa"
+    }
+  }
+]

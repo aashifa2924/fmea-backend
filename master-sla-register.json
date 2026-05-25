@@ -1,0 +1,15 @@
+[
+  {
+    "sla_register_id": "SLA-REG-001",
+    "obligation_id": "OBL-001a",
+    "sla_type": "Regulatory",
+    "sla_threshold_hours": 720,
+    "effective_from": "2026-01-01",
+    "client_editable": false,
+    "active_flag": true,
+    "approval_status": "Approved",
+    "version": 2,
+    "effective_to": null,
+    "updated_by": "aashifa"
+  }
+]

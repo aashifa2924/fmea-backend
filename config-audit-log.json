@@ -1,0 +1,69 @@
+[
+  {
+    "audit_id": "AUD-1779713275688",
+    "timestamp": "2026-05-25T12:47:55.688Z",
+    "table_name": "sla-register",
+    "rule_id": "SLA-REG-001",
+    "action": "UPDATE_DRAFT",
+    "changed_by": "aashifa",
+    "old_value": {
+      "sla_register_id": "SLA-REG-001",
+      "obligation_id": "OBL-001a",
+      "sla_type": "Regulatory",
+      "sla_threshold_hours": 690,
+      "effective_from": "2026-01-01",
+      "client_editable": false,
+      "active_flag": true,
+      "approval_status": "Approved",
+      "version": 1,
+      "effective_to": null
+    },
+    "new_value": {
+      "sla_register_id": "SLA-REG-001",
+      "obligation_id": "OBL-001a",
+      "sla_type": "Regulatory",
+      "sla_threshold_hours": 720,
+      "effective_from": "2026-01-01",
+      "client_editable": false,
+      "active_flag": true,
+      "approval_status": "Draft",
+      "version": 2,
+      "effective_to": null,
+      "updated_by": "aashifa"
+    }
+  },
+  {
+    "audit_id": "AUD-1779713324495",
+    "timestamp": "2026-05-25T12:48:44.496Z",
+    "table_name": "sla-register",
+    "rule_id": "SLA-REG-001",
+    "action": "APPROVE",
+    "changed_by": "aashifa",
+    "old_value": {
+      "sla_register_id": "SLA-REG-001",
+      "obligation_id": "OBL-001a",
+      "sla_type": "Regulatory",
+      "sla_threshold_hours": 720,
+      "effective_from": "2026-01-01",
+      "client_editable": false,
+      "active_flag": true,
+      "approval_status": "Draft",
+      "version": 2,
+      "effective_to": null,
+      "updated_by": "aashifa"
+    },
+    "new_value": {
+      "sla_register_id": "SLA-REG-001",
+      "obligation_id": "OBL-001a",
+      "sla_type": "Regulatory",
+      "sla_threshold_hours": 720,
+      "effective_from": "2026-01-01",
+      "client_editable": false,
+      "active_flag": true,
+      "approval_status": "Approved",
+      "version": 2,
+      "effective_to": null,
+      "updated_by": "aashifa"
+    }
+  }
+]

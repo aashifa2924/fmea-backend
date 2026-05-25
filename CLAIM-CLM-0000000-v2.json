@@ -1,0 +1,64 @@
+{
+  "case_id": "CLAIM-CLM-0000000",
+  "failure_type": "Timing Violation",
+  "archetype_matched": [
+    "Human Physical"
+  ],
+  "risk_score": 0.81,
+  "risk_statement": "Delay in claims handling leading to elevated operational workflow risk",
+  "severity_rationale": "SLA breach condition triggered for claims handling delay",
+  "input_references": [
+    "EVT-38F9C1EC",
+    "EVT-BD400969"
+  ],
+  "scoring_inputs": {
+    "observed_mttd_hours": 66.73,
+    "fos_uphold_pct": 4,
+    "repair_count": 1,
+    "condition_name": "SLA_BREACH_FLAG",
+    "modifiers": {
+      "vulnerable_customer": false,
+      "financial_harm": false,
+      "consumer_duty_breach": false,
+      "fos_referral_received": false,
+      "criminal_liability": false
+    }
+  },
+  "sld": {
+    "signal": "Rule-based detection",
+    "rationale": "Claim workflow exceeded expected promptness thresholds",
+    "source_citation": {
+      "obligation_id": "OBL-001a",
+      "clause_citation": "ICOBS 8.1.1R",
+      "verbatim": "Claim must be handled promptly and fairly."
+    }
+  },
+  "created_at": "2026-05-01T09:00:00Z",
+  "updated_at": "2026-05-25T12:12:26.799Z",
+  "version": 2,
+  "fmea": {
+    "severity": 9,
+    "occurrence": 1,
+    "detectability": 9,
+    "rpn": 81,
+    "proof_chain": {
+      "s": {
+        "s_score": 9,
+        "s_base": 9,
+        "rule_id": "SEV-001",
+        "regulatory_reference": "ICOBS 8.1.1R"
+      },
+      "o": {
+        "o_score": 1,
+        "o_base": 1,
+        "rework_delta": 0,
+        "rule_id": "OCC-001"
+      },
+      "d": {
+        "d_score": 9,
+        "band": "Customer-detected gap",
+        "rule_id": "DET-007"
+      }
+    }
+  }
+}

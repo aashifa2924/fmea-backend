@@ -1,0 +1,11 @@
+[
+  {
+    "event_lineage_id": "EL-001",
+    "source_event_type": "CLAIM_NOTIFICATION_EVENT_TYPE",
+    "target_event_type": "SETTLEMENT_EVENT_TYPE",
+    "relationship_type": "expectsEvent",
+    "active_flag": true,
+    "approval_status": "Approved",
+    "version": 1
+  }
+]
